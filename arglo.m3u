@@ -7,6 +7,8 @@ https://live20.bozztv.com/akamaissh101/ssh101/simptestnews/chunks.m3u8
 http://10.1.95.10/Live/1eb02216c6a11645fc9daa84fd8c2366/online-24-7_404.m3u8
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/789/635/png-transparent-homer-simpson-marge-simpson-bart-simpson-television-show-los-simpsons-television-text-cartoon.png" group-title="24/7", Simpson 24/7 4
 https://live20.bozztv.com/akamaissh101/ssh101/simplat/chunks.m3u8
+#EXTINF:-1 group-title:"24/7", Simpsons En
+https://sxcce.dpdns.org/live/1365130.m3u8
 #EXTINF:-1 tvg-logo="https://www.pngall.com/wp-content/uploads/13/Anime-Logo-PNG-HD-Image.png" group-title="Animation", Anime2
 https://live20.bozztv.com/giatvplayout7/giatv-209624/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dubpaq6.png" group-title="Animation", AnimaKIDS
