@@ -63,6 +63,8 @@ https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16476
 https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16477
 #EXTINF:-1 tvg-id="Locomotion.ar@SD" tvg-logo="https://ragnarokargumental3.wordpress.com/wp-content/uploads/2016/10/locomotion_by_minino.png" group-title="Animation",Locomotion
 https://live20.bozztv.com/akamaissh101/ssh101/myevent2025/chunks.m3u8
+#EXTINF:-1 group-title="Cine", Historias de Corazón
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16721
 #EXTINF:-1 tvg-id="MagicKids.ar@SD" tvg-logo="https://i.imgur.com/CMImqQY.png" group-title="Animation",Magic Kids
 https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="Animation", Max Anime
