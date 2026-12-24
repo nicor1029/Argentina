@@ -89,7 +89,5 @@ https://5dcabf026b188.streamlock.net/StreamUnife/livestream/playlist.m3u8
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.appcreator24.com/srv/imgs/gen/3071707_ico.png" group-title="Religioso", Vida al Maximo tv
 https://live20.bozztv.com/akamaissh101/ssh101/vidaalmaximo11/playlist.m3u8
-#EXTINF:-1 group-title="Radio", Radio Disney
-https://27373.live.streamtheworld.com:443/DISNEY_ARG_BA_ADP
-#EXTINF:-1 group-title="Radio", Rock & Pop
-https://24223.live.streamtheworld.com:443/ROCKANDPOP_SC
+#EXTINF:-1 group-title="Cine", Webstern bound español
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16611
