@@ -7,7 +7,7 @@ http://10.1.95.10/Live/1eb02216c6a11645fc9daa84fd8c2366/online-24-7_404.m3u8
 https://sxcce.dpdns.org/live/1365130.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Cine", ABTV Bariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
-#EXTINF:-1 tvg-logo="https://alphatv.radioalphasv.com/img/logo%20isotipoalpha.png" group-title="Religioso" Alpha tv
+#EXTINF:-1 tvg-logo="https://alphatv.radioalphasv.com/img/logo%20isotipoalpha.png" group-title="Religioso", Alpha tv
 https://adjstreaming.es:3020/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dubpaq6.png" group-title="Animation", AnimaKIDS
 https://live-evg8.tv360.bitel.com.pe/bitel/animakids/playlist.m3u8?uid=3600969
