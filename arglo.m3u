@@ -5,7 +5,7 @@ https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
 http://10.1.95.10/Live/1eb02216c6a11645fc9daa84fd8c2366/online-24-7_404.m3u8
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/789/635/png-transparent-homer-simpson-marge-simpson-bart-simpson-television-show-los-simpsons-television-text-cartoon.png" group-title="24/7", Simpson 24/7 Eng
 https://sxcce.dpdns.org/live/1365130.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Cine", ABTV Bariloche
+#EXTINF:-1 tvg-logo="https://abtvbariloche.com.ar/wp-content/uploads/2024/11/Play.png" group-title="Cine", ABTV Bariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 #EXTINF:-1 tvg-logo="https://alphatv.radioalphasv.com/img/logo%20isotipoalpha.png" group-title="Religioso", Alpha tv
 https://adjstreaming.es:3020/stream/play.m3u8
