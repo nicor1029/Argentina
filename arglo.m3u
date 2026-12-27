@@ -11,7 +11,7 @@ https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 https://adjstreaming.es:3020/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/dubpaq6.png" group-title="Animation", AnimaKIDS
 https://live-evg8.tv360.bitel.com.pe/bitel/animakids/playlist.m3u8?uid=3600969
-#EXTINF:-1 group-title="Animation", AZTV
+#EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/c96848219e9020d88c67ea7c0e778504.webp" group-title="Animation", AZTV
 http://animezonetv.net/hls/stream.m3u8
 #EXTINF:-1 tvg-id="bitMe.mx@SD" group-title="Animation",bitMe (1080p)
 https://sxcce.dpdns.org/live/1288385.m3u8
