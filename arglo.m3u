@@ -19,7 +19,7 @@ https://sxcce.dpdns.org/live/1288385.m3u8
 https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
 #EXTINF:-1 tvg-logo="https://media.canalnet.tv/2024/05/CYaZv3N.jpg" group-title="Cine", Caras TV
 https://unlimited1-saopaulo.dps.live/carastv/carastv.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Cine", Cinco TV Tigre
+#EXTINF:-1 tvg-logo="https://cincotv.com.ar/wp-content/uploads/2026/10/LOGO-SOLO.png" group-title="Cine", Cinco TV Tigre
 https://videostream.shockmedia.com.ar/hls/cincotv/cincotv.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Cartoon_Network_logo_%282004-2010%29.svg/330px-Cartoon_Network_logo_%282004-2010%29.svg.png" group-title="Animation", CN CITY
 https://envivo.cncity.live/hls/envivo.m3u8
