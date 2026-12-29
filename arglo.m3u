@@ -13,7 +13,7 @@ https://adjstreaming.es:3020/stream/play.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/animakids/playlist.m3u8?uid=3600969
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/c96848219e9020d88c67ea7c0e778504.webp" group-title="Animation", AZTV
 http://animezonetv.net/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/54/BitMe_2025.svg" group-title="Animation",bitMe (1080p)
+#EXTINF:-1 tvg-logo="https://prensa.televisa.com/wp-content/uploads/2022/03/bitme-1.jpg" group-title="Animation",bitMe (1080p)
 https://sxcce.dpdns.org/live/1288385.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/bob-esponja-logo-png-transparent.png" group-title="Animation", Bob Esponja
 https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
