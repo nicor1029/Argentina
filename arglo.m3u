@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="BayresTV" tvg-name="Bayres TV" tvg-logo="https://bayrestv.com.ar/logo-bayrestv.png" group-title="Argentina",Bayres TV
-#EXTVLCOPT:http-referrer=https://bayrestv.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/389/717/png-transparent-the-simpsons-bart-simpson-marge-simpson-logo-simpsons-television-heroes-text.png" group-title="24/7", Simpson 24/7
 https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/506/211/png-transparent-the-simpsons-bart-simpson-lisa-simpson-homer-simpson-mr-burns-marge-simpson-the-simpsons-movie-food-springfield-text.png" group-title="24/7", Simpson 24/7 2
@@ -29,6 +25,8 @@ https://videostream.shockmedia.com.ar/hls/cincotv/cincotv.m3u8
 https://envivo.cncity.live/hls/envivo.m3u8
 #EXTINF:-1 tvg-logo="https://ffprods3.b-cdn.net/c/433/images/CWAvbcHhN6XZ87MW32gzFg.jpg" group-title="Cine", Cindie TV
 https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16814
+#EXTINF:-1 group-title="Cine", Cuando los Angeles caen
+https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16920
 #EXTINF:-1 tvg-logo="https://www.dreiko.com/wp-content/uploads/2026/07/Dreikotv.png" group-title="Animation", Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Animation", EnerGeek
