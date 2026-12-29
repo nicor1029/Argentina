@@ -13,7 +13,7 @@ https://adjstreaming.es:3020/stream/play.m3u8
 https://live-evg8.tv360.bitel.com.pe/bitel/animakids/playlist.m3u8?uid=3600969
 #EXTINF:-1 tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/c96848219e9020d88c67ea7c0e778504.webp" group-title="Animation", AZTV
 http://animezonetv.net/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://prensa.televisa.com/wp-content/uploads/2022/03/bitme-1.jpg" group-title="Animation",bitMe (1080p)
+#EXTINF:-1 tvg-logo="https://prensa.televisa.com/wp-content/uploads/2022/03/bitme-1.jpg" group-title="Animation",bitMe MX
 https://sxcce.dpdns.org/live/1288385.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.freebiesupply.com/logos/large/2x/bob-esponja-logo-png-transparent.png" group-title="Animation", Bob Esponja
 https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
@@ -83,7 +83,7 @@ https://stream.arcast.net:4443/canal21/ngrp:canal21_all/playlist.m3u8
 https://media.cdnvid.com/public/setentasietetv.m3u8
 #EXTINF:-1 tvg-id="TVManaArgentina.ar@SD" tvg-logo="https://i.imgur.com/jars0mP.png" group-title="Religioso",TV Maná Argentina
 https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="UnifeTV.ar@SD" tvg-logo="https://i.imgur.com/TLM592m.png" group-title="Religioso",Unife TV
+#EXTINF:-1 tvg-id="UnifeTV.ar@SD" tvg-logo="https://i.imgur.com/TLM592m.png" group-title="Religioso",Unife TV MX
 https://unife.b-cdn.net/unife/playlist.m3u8
 #EXTINF:-1 tvg-id="UnifeTV.ar@SD" tvg-logo="https://i.imgur.com/TLM592m.png" group-title="Religioso",Unife TV Arg
 https://cdn.mycloudstream.io/hls/live/broadcast/pgv5kerk/index.m3u8
