@@ -1,4 +1,8 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="BayresTV" tvg-name="Bayres TV" tvg-logo="https://bayrestv.com.ar/logo-bayrestv.png" group-title="Argentina",Bayres TV
+#EXTVLCOPT:http-referrer=https://bayrestv.com.ar/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/389/717/png-transparent-the-simpsons-bart-simpson-marge-simpson-logo-simpsons-television-heroes-text.png" group-title="24/7", Simpson 24/7
 https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/506/211/png-transparent-the-simpsons-bart-simpson-lisa-simpson-homer-simpson-mr-burns-marge-simpson-the-simpsons-movie-food-springfield-text.png" group-title="24/7", Simpson 24/7 2
