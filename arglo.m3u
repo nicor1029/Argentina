@@ -29,11 +29,11 @@ https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16814
 https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16920
 #EXTINF:-1 tvg-logo="https://www.dreiko.com/wp-content/uploads/2026/07/Dreikotv.png" group-title="Animation", Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Animation", EnerGeek
+#EXTINF:-1 tvg-logo="https://energeek.cl/wp-content/themes/EnerGeek-Theme-pop/assets/img/logo2.png" group-title="Animation", EnerGeek
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
-#EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/eg-fan-2.png" group-title="Animation", EnerGeek FanPop
+#EXTINF:-1 tvg-logo="https://energeek.cl/wp-content/themes/EnerGeek-Theme-pop/assets/img/logo2.png" group-title="Animation", EnerGeek FanPop
 https://cl-2.backend.energeek.cl/bkp/egfanweb/index.m3u8?token=W3bEnerG33k2026
-#EXTINF:-1 tvg-logo="" group-title="Animation", EnerGeek Radio
+#EXTINF:-1 tvg-logo="https://energeek.cl/wp-content/themes/EnerGeek-Theme-pop/assets/img/logo2.png" group-title="Animation", EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradioweb/index.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/entch.png" group-title="Cine", Ent Channel
 https://cdn.global.elektamedia.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
