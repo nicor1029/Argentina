@@ -25,7 +25,7 @@ https://videostream.shockmedia.com.ar/hls/cincotv/cincotv.m3u8
 https://envivo.cncity.live/hls/envivo.m3u8
 #EXTINF:-1 tvg-logo="https://ffprods3.b-cdn.net/c/433/images/CWAvbcHhN6XZ87MW32gzFg.jpg" group-title="Cine", Cindie TV
 https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16814
-#EXTINF:-1 group-title="Cine", Cuando los Angeles caen
+#EXTINF:-1 tvg-logo="https://wwwimage-us.plutostatic.tv/thumbnails/photos/w400-q80/ptv/episodes/69c61a2726eeec8415445e2e/screenshot16_9_1783959892137.jpg" group-title="Cine", Cuando los Angeles caen
 https://stream.ads.ottera.tv/playlist.m3u8?content_livestream=1&network_id=16920
 #EXTINF:-1 tvg-logo="https://www.dreiko.com/wp-content/uploads/2026/07/Dreikotv.png" group-title="Animation", Dreiko TV
 https://cloudvideo.servers10.com:8081/8020/index.m3u8
