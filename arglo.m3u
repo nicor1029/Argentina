@@ -1,10 +1,162 @@
-#EXTM3U
+#EXTM3U  x-tvg-url="https://github.com/luisms123/tdt/raw/master/guiacanales.xml.gz"
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/389/717/png-transparent-the-simpsons-bart-simpson-marge-simpson-logo-simpsons-television-heroes-text.png" group-title="24/7", Simpson 24/7
 https://stream-cdn-iad3.vaughnsoft.net/play/live_simpson_maniahd193.flv
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/506/211/png-transparent-the-simpsons-bart-simpson-lisa-simpson-homer-simpson-mr-burns-marge-simpson-the-simpsons-movie-food-springfield-text.png" group-title="24/7", Simpson 24/7 2
 http://10.1.95.10/Live/1eb02216c6a11645fc9daa84fd8c2366/online-24-7_404.m3u8
 #EXTINF:-1 tvg-logo="https://w7.pngwing.com/pngs/789/635/png-transparent-homer-simpson-marge-simpson-bart-simpson-television-show-los-simpsons-television-text-cartoon.png" group-title="24/7", Simpson 24/7 Eng
 https://sxcce.dpdns.org/live/1365130.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/energeek-c1.png" group-title="NeoTV" tvg-id="EnerGeekRetro" tvg-name="EnerGeek Retro", EnerGeek Retro
+https://cl-2.backend.energeek.cl/bkp/egretroweb/video.m3u8?token=NeoTVCL
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/energeek-c1.png" group-title="NeoTV" tvg-id="EnerGeekRetro" tvg-name="EnerGeek Retro Mov", EnerGeek Retro - Op. Movil
+https://cl-2.backend.energeek.cl/bkp/egretro/mobile/video.m3u8?token=NeoTVCL
+#EXTINF:-1  tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_brand.png" group-title="NeoTV" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN", EnerGeek FAN
+https://cl-2.backend.energeek.cl/bkp/egfanweb/video.m3u8?token=NeoTVCL
+#EXTINF:-1  tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_brand.png" group-title="NeoTV" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN Mov", EnerGeek FAN - Op. Movil
+https://cl-2.backend.energeek.cl/bkp/egfan/mobile/video.m3u8?token=NeoTVCL
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/eg-radio-new.png" group-title="NeoTV" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio", EnerGeek Radio
+https://cl-2.backend.energeek.cl/bkp/egradioweb/video.m3u8?token=NeoTVCL
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/eg-radio-new.png" group-title="NeoTV" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio Mov", EnerGeek Radio - Op. Movil
+https://cl-2.backend.energeek.cl/bkp/egradio/mobile/video.m3u8?token=NeoTVCL
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-channel.png" group-title="NeoTV" tvg-id="ENTChannel" tvg-name="ENT Channel", ENT Channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-family.png" group-title="NeoTV" tvg-id="ENTFamily" tvg-name="ENT Family", ENT Family
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-classic.png" group-title="NeoTV" tvg-id="ENTClassic" tvg-name="ENT Classic", ENT Classic
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-drama.png" group-title="NeoTV" tvg-id="ENTDrama" tvg-name="ENT Drama", ENT Drama
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-life.png" group-title="NeoTV" tvg-id="ENTLife" tvg-name="ENT Life", ENT Life
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-movies.png" group-title="NeoTV" tvg-id="ENTMovies" tvg-name="ENT Movies", ENT Movies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/totalmusic.png" group-title="NeoTV" tvg-id="Totalmusic" tvg-name="Totalmusic", Totalmusic
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/totalmusic-80s.png" group-title="NeoTV" tvg-id="Totalmusic80s" tvg-name="Totalmusic 80s", Totalmusic 80s
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/totalmusic-00s.png" group-title="NeoTV" tvg-id="Totalmusic00s" tvg-name="Totalmusic 00s", Totalmusic 00s
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-extreme.png" group-title="NeoTV" tvg-id="ENTExtreme" tvg-name="ENT Extreme", ENT Extreme
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ent-comedy.png" group-title="NeoTV" tvg-id="ENTComedy" tvg-name="ENT Comedy", ENT Comedy
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/dreikotv.png" group-title="NeoTV" tvg-id="DreikoTV" tvg-name="Dreiko TV", Dreiko TV
+https://cloudvideo.servers10.com:8081/8020/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/variedtv.png" group-title="NeoTV" tvg-id="VariedTV" tvg-name="Varied TV", Varied TV
+https://live20.bozztv.com/akamaissh101/ssh101/variedtvonline/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/zyoontv.png" group-title="NeoTV" tvg-id="ZyoonTV" tvg-name="Zyoon TV", Zyoon TV
+https://live20.bozztv.com/giatv/giatv-ZYOONTV/ZYOONTV/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/p-bitt-channel.png" group-title="NeoTV" tvg-id="BittTV" tvg-name="Bitt TV", Bitt TV
+https://cl-2.backend.energeek.cl/bitt-neo/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/vconline.png" group-title="NeoTV" tvg-id="VCONLINE" tvg-name="VCONLINE", VCONLINE
+https://panel.tvstream.cl:1936/8024/8024/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/tvo-bl.png" group-title="NeoTV" tvg-id="TVOSanVicente" tvg-name="TVO San Vicente", TVO San Vicente
+https://5ff3d9babae13.streamlock.net/8014/8014/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/tvm.png" group-title="NeoTV" tvg-id="TVM" tvg-name="TVM", TVM
+https://origin.skarnetchile.com:8081/tvm-hd/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/caracola-tv.png" group-title="NeoTV" tvg-id="CaracolaTV" tvg-name="Caracola TV", Caracola TV
+https://wifispeed.trapemn.tv:1936/comunales/caracola-tv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/surtv.png" group-title="NeoTV" tvg-id="SurTV" tvg-name="Sur TV", Sur TV
+https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/suyai-tv.png" group-title="NeoTV" tvg-id="SuyaiTV" tvg-name="Suyai Televisión", Suyai Televisión
+https://cl-2.backend.energeek.cl/SuyaiTV-Neo/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/radio-suyai-tv.png" group-title="NeoTV" tvg-id="RadioSuyaiTV" tvg-name="Radio Suyai TV", Radio Suyai TV
+https://cl-2.backend.energeek.cl/RadioSuyai-Neo/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/fantasia-tv.png" group-title="NeoTV" tvg-id="FantasiaTV" tvg-name="Fantasia TV", Fantasia TV
+https://v2.tustreaming.cl/fantasiatv/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/maulevision.png" group-title="NeoTV" tvg-id="Maulevision" tvg-name="Maulevisión", Maulevisión
+https://v2.tustreaming.cl/maulevisiontv/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ruidostv.png" group-title="NeoTV" tvg-id="RuidosTV" tvg-name="Ruidos TV", Ruidos TV
+https://tv1.ruidosfm.cl/ruidosfm/stream.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/parentesis-tv-1.png" group-title="NeoTV" tvg-id="ParentesisTV" tvg-name="Parentesis TV", Parentesis TV
+https://freya.mivideo.pro/parentesistv/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/autonoma-tv.png" group-title="NeoTV" tvg-id="AutonomaTV" tvg-name="Autonoma TV", Autonoma TV
+https://wifispeed.trapemn.tv:1936/comunales/autonoma-tv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/onda-radio-tv.png" group-title="NeoTV" tvg-id="OndaRadioTV" tvg-name="Onda Radio TV", Onda Radio TV
+https://tv.arkeo.cl:1936/ondaradiotv/ondaradiotv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/lms.png" group-title="NeoTV" tvg-id="LMSTV" tvg-name="Canal LMS", Canal LMS
+https://live20.bozztv.com/akamaissh101/ssh101/canallms/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/lim-tv.png" group-title="NeoTV" tvg-id="InvasivaTV" tvg-name="Invasiva TV", Invasiva TV
+https://video.wilohosting.com:19360/invasivatv/invasivatv.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/gogoplay-tv.png" group-title="NeoTV" tvg-id="Gogoplay" tvg-name="Gogoplay TV", Gogoplay TV
+https://lbgo.bozztv.com/ssh101/ssh101/gogoplay/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/canal-2-quellon.png" group-title="NeoTV" tvg-id="Canal2Quellon" tvg-name="Canal 2 Quellón", Canal 2 Quellón
+https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/emanuel7-tv.png" group-title="NeoTV" tvg-id="Emanuel7" tvg-name="Emanuel7 TV", Emanuel7 TV
+https://stv1.voxbr.com.br/emanuel7tv/emanuel7tv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/max-anime-3-c.png" group-title="NeoTV" tvg-id="MAXAnime" tvg-name="MAX Anime", MAX Anime
+https://cdnlive.klicgo.net/maxanime/live/playlist_dvr.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/voiceOver-radiotv.png" group-title="NeoTV" tvg-id="VoiceOverRadio" tvg-name="VoiceOver Radio TV", VoiceOver Radio TV
+https://tvservices.fullhd-streaming.com:3941/multi_web/play.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/radio-carolina.png" group-title="NeoTV" tvg-id="RadioCarolina" tvg-name="Radio Carolina", Radio Carolina
+https://mdstrm.com/live-stream-playlist/63a06468117f42713374addd.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/autonoma-tv.png" group-title="NeoTV" tvg-id="AutonomaRadio" tvg-name="Autonoma Radio", Autonoma Radio
+https://wifispeed.trapemn.tv:1936/radios/autonoma-radio/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/maxima-radio.png" group-title="NeoTV" tvg-id="MaximaRadio" tvg-name="Maxima Radio", Maxima Radio
+https://5ff3d9babae13.streamlock.net/ttedvzwrvn/ttedvzwrvn/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/mas-fm.png" group-title="NeoTV" tvg-id="MasFM" tvg-name="Más FM", Más FM
+https://vivo.solumedia.com:19360/masfm/masfm.m3u8
+#EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/kpop-tv.png" group-title="NeoTV" tvg-id="KpopTV" tvg-name="Kpop TV", Kpop TV
+https://183.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/sicardi-tv.png" group-title="NeoTV" tvg-id="SicardiTV" tvg-name="Sicardi TV", Sicardi TV
+https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/umag-2.png" group-title="NeoTV" tvg-id="UMAG2" tvg-name="UMAG 2", UMAG 2
+https://tls-cl.cdnz.cl/umag1/live/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/subela-radio.png" group-title="NeoTV" tvg-id="Subela" tvg-name="Subela Radio", Subela Radio
+https://mdstrm.com/live-stream-playlist/6580414b99f9d36397019551.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/planetaTV-music.png" group-title="NeoTV" tvg-id="PlanetaTV" tvg-name="PlanetaTV", PlanetaTV
+https://tls-cl.cdnz.cl/envivo/live/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/magic-kids.png" group-title="NeoTV" tvg-id="MagicKidsSite" tvg-name="Magic Kids 24/7", Magic Kids 24/7
+https://kiiroilabs.ddns.net/magickids/stream/stream.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/clicktv.png" group-title="NeoTV" tvg-id="ClickTV" tvg-name="ClickTV", ClickTV
+https://v2.tustreaming.cl/clicktv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/canal-2-san-antonio.png" group-title="NeoTV" tvg-id="Canal2SanAntonio" tvg-name="Canal 2 San Antonio", Canal 2 San Antonio
+https://unlimited1-cl-isp.dps.live/canal2/canal2.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/bayrestv.png" group-title="NeoTV" tvg-id="BayresTV" tvg-name="BayresTV", BayresTV
+https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/gentv-digital.png" group-title="NeoTV" tvg-id="GenTV" tvg-name="GenTV Digital", GenTV Digital
+https://srv3.zcast.com.br/gentv/gentv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/telemax.png" group-title="NeoTV" tvg-id="TeleMAX" tvg-name="TeleMAX", TeleMAX
+https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/el-3-de-conce.png" group-title="NeoTV" tvg-id="El3DeConce" tvg-name="El 3 de Conce", El 3 de Conce
+https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/la-granja-tv.png" group-title="NeoTV" tvg-id="LaGranjaTV" tvg-name="La Granja TV", La Granja TV
+https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/pichilemu-tv.png" group-title="NeoTV" tvg-id="PichilemuTV" tvg-name="Pichilemu TV", Pichilemu TV
+https://5ff3d9babae13.streamlock.net/8028/8028/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/taltal-tv.png" group-title="NeoTV" tvg-id="TaltalTV" tvg-name="Taltal TV", Taltal TV
+https://183.bozztv.com/giatv/giatv-TALTALTVHD/TALTALTVHD/chunks.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/supersonika.png" group-title="NeoTV" tvg-id="SuperSonikaFM" tvg-name="SuperSonika FM", SuperSonika FM
+https://unlimited1-us.dps.live/supersonikatv/supersonikatv.smil/supersonikatv/livestream1/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/santa-maria-tv.png" group-title="NeoTV" tvg-id="SantaMariaTV" tvg-name="Santa Maria TV", Santa Maria TV
+https://unlimited1-cl-isp.dps.live/smtv/smtv.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/net-tv.png" group-title="NeoTV" tvg-id="NetTV" tvg-name="Net TV", Net TV
+https://unlimited1-cl-isp.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ucv-television.png" group-title="NeoTV" tvg-id="UCVTV" tvg-name="UCV Televisión", UCV Televisión
+https://unlimited2-cl-isp.dps.live/ucvtv2/ucvtv2.smil/ucvtv2/livestream2/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ucv-television.png" group-title="NeoTV" tvg-id="UCVE" tvg-name="UCV Eventos", UCV Eventos
+https://unlimited1-cl-isp.dps.live/ucvtveventos/ucvtveventos.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/neotv-digital.png" group-title="NeoTV" tvg-id="NeoTVD" tvg-name="NeoTV Digital", NeoTV Digital
+https://videostream.shockmedia.com.ar:19360/neotvdigital/neotvdigital.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/next-hd-2.png" group-title="NeoTV" tvg-id="NextHD" tvg-name="Next HD", Next HD
+https://live.enhdtv.com:19360/nexthd/nexthd.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/ntv-png.png" group-title="NeoTV" tvg-id="NTV" tvg-name="NTV", NTV
+https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/uchile-tv.png" group-title="NeoTV" tvg-id="UChileTV" tvg-name="UChile TV", UChile TV
+https://unlimited1-cl-isp.dps.live/uchiletv/uchiletv.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/nativatv.png" group-title="NeoTV" tvg-id="NativaTV" tvg-name="Nativa TV", Nativa TV
+https://origin-us.streaminghd.cl/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/vision-plus-tv.png" group-title="NeoTV" tvg-id="VisionPlusTV" tvg-name="Visión Plus TV", Visión Plus TV
+https://5ff3d9babae13.streamlock.net/jwagpqxehu/jwagpqxehu/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/americatv-chile.png" group-title="NeoTV" tvg-id="AmericaTVCL" tvg-name="AmericaTV Chile", AmericaTV Chile
+https://v2.tustreaming.cl/radioamericatv/index.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/tvmas-png.png" group-title="NeoTV" tvg-id="TVMAS" tvg-name="TV+", TV+
+https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/contivision.png" group-title="NeoTV" tvg-id="Contivision" tvg-name="Contivisión", Contivisión
+https://unlimited1-cl-isp.dps.live/cm/cm.smil/playlist.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/chilevisual.png" group-title="NeoTV" tvg-id="ChileVisualCl" tvg-name="Chilevisual Classic", Chilevisual Classic
+https://streaming.bitsur.cl:3243/stream/play.m3u8
+#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/nina-tv.png" group-title="NeoTV" tvg-id="NinaTV" tvg-name="NinaTV", NinaTV
+https://tv1.ninatv.cl/web/stream.m3u8
 #EXTINF:-1 tvg-logo="https://abtvbariloche.com.ar/wp-content/uploads/2024/11/Play.png" group-title="Cine", ABTV Bariloche
 https://videostream.shockmedia.com.ar/hls/abtvbariloche/abtvbariloche.m3u8
 #EXTINF:-1 tvg-logo="https://alphatv.radioalphasv.com/img/logo%20isotipoalpha.png" group-title="Religioso", Alpha tv
