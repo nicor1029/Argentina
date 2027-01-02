@@ -78,7 +78,7 @@ https://live20.bozztv.com/akamaissh101/ssh101/canallms/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/lim-tv.png" group-title="NeoTV" tvg-id="InvasivaTV" tvg-name="Invasiva TV", Invasiva TV
 https://video.wilohosting.com:19360/invasivatv/invasivatv.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/gogoplay-tv.png" group-title="NeoTV" tvg-id="Gogoplay" tvg-name="Gogoplay TV", Gogoplay TV
-https://lbgo.bozztv.com/ssh101/ssh101/gogoplay/playlist.m3u8
+https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAY/NEOGOGOPLAY/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/canal-2-quellon.png" group-title="NeoTV" tvg-id="Canal2Quellon" tvg-name="Canal 2 Quellón", Canal 2 Quellón
 https://unlimited1-cl-isp.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/emanuel7-tv.png" group-title="NeoTV" tvg-id="Emanuel7" tvg-name="Emanuel7 TV", Emanuel7 TV
