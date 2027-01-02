@@ -7,12 +7,8 @@ http://10.1.95.10/Live/1eb02216c6a11645fc9daa84fd8c2366/online-24-7_404.m3u8
 https://sxcce.dpdns.org/live/1365130.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/energeek-c1.png" group-title="NeoTV" tvg-id="EnerGeekRetro" tvg-name="EnerGeek Retro", EnerGeek Retro
 https://cl-2.backend.energeek.cl/bkp/egretroweb/video.m3u8?token=NeoTVCL
-#EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/energeek-c1.png" group-title="NeoTV" tvg-id="EnerGeekRetro" tvg-name="EnerGeek Retro Mov", EnerGeek Retro - Op. Movil
-https://cl-2.backend.energeek.cl/bkp/egretro/mobile/video.m3u8?token=NeoTVCL
 #EXTINF:-1  tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_brand.png" group-title="NeoTV" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN", EnerGeek FAN
 https://cl-2.backend.energeek.cl/bkp/egfanweb/video.m3u8?token=NeoTVCL
-#EXTINF:-1  tvg-logo="https://cdn.energeek.cl/logos/EG-Fan-2025_brand.png" group-title="NeoTV" tvg-id="EnerGeekFan" tvg-name="EnerGeek FAN Mov", EnerGeek FAN - Op. Movil
-https://cl-2.backend.energeek.cl/bkp/egfan/mobile/video.m3u8?token=NeoTVCL
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/eg-radio-new.png" group-title="NeoTV" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio", EnerGeek Radio
 https://cl-2.backend.energeek.cl/bkp/egradioweb/video.m3u8?token=NeoTVCL
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/eg-radio-new.png" group-title="NeoTV" tvg-id="EnerGeekRadio" tvg-name="EnerGeek Radio Mov", EnerGeek Radio - Op. Movil
@@ -96,7 +92,7 @@ https://5ff3d9babae13.streamlock.net/ttedvzwrvn/ttedvzwrvn/playlist.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/mas-fm.png" group-title="NeoTV" tvg-id="MasFM" tvg-name="Más FM", Más FM
 https://vivo.solumedia.com:19360/masfm/masfm.m3u8
 #EXTINF:-1 tvg-logo="https://neotv.energeek.cl/assets/img/channels/kpop-tv.png" group-title="NeoTV" tvg-id="KpopTV" tvg-name="Kpop TV", Kpop TV
-https://183.bozztv.com/giatv/giatv-kpoptvplay/kpoptvplay/playlist.m3u8
+https://live.kpoptv.top/cdn/index.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/sicardi-tv.png" group-title="NeoTV" tvg-id="SicardiTV" tvg-name="Sicardi TV", Sicardi TV
 https://vivo.solumedia.com:19360/sicarditv/sicarditv.m3u8
 #EXTINF:-1  tvg-logo="https://neotv.energeek.cl/assets/img/channels/umag-2.png" group-title="NeoTV" tvg-id="UMAG2" tvg-name="UMAG 2", UMAG 2
